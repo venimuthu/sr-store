@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Serif+Display&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --green: #1a7a4a;
+  --green-light: #22a85f;
+  --green-pale: #eaf3de;
+  --green-mid: #c0dd97;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: #f5f9f6;
+  color: #0d1f17;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c0dd97; border-radius: 2px; }
+
+.font-serif { font-family: 'DM Serif Display', serif; }
+
+@layer components {
+  .btn-primary {
+    @apply bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-green-500 transition-colors cursor-pointer border-none;
+  }
+  .btn-outline {
+    @apply bg-white text-green-600 border border-green-100 px-4 py-2 rounded-lg
+           text-sm font-medium hover:bg-green-50 transition-colors cursor-pointer;
+  }
+  .card {
+    @apply bg-white border border-gray-100 rounded-xl p-5;
+  }
+  .pill-green  { @apply bg-green-50 text-green-800 text-xs font-medium px-2 py-0.5 rounded-full; }
+  .pill-orange { @apply bg-amber-50 text-amber-800 text-xs font-medium px-2 py-0.5 rounded-full; }
+  .pill-blue   { @apply bg-blue-50  text-blue-800  text-xs font-medium px-2 py-0.5 rounded-full; }
+  .pill-gray   { @apply bg-gray-100 text-gray-600  text-xs font-medium px-2 py-0.5 rounded-full; }
+  .pill-red    { @apply bg-red-50   text-red-800   text-xs font-medium px-2 py-0.5 rounded-full; }
+}

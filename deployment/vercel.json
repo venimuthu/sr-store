@@ -1,0 +1,14 @@
+{
+  "name": "sr-store-frontend",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://sr-store-api.up.railway.app",
+    "NEXT_PUBLIC_STORE_NAME": "SR Department Store"
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://sr-store-api.up.railway.app/api/:path*" }
+  ]
+}

@@ -1,0 +1,18 @@
+# railway.toml — SR Store Backend on Railway
+# Deploy: railway up
+
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "npm run db:migrate && npm run start"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+[[services]]
+name = "sr-store-api"
+source = "backend"
+
+[services.variables]
+NODE_ENV = "production"
+PORT = "4000"
