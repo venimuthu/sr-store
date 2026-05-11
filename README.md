@@ -131,4 +131,4 @@ vercel --prod
 
 ---
 
-Built for SR Department Store, Tambaram, Tamil Nadu, India 🙏
+Built for SR Department Store, Trichy, Tamil Nadu, India 🙏
